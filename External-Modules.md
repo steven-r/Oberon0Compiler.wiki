@@ -51,3 +51,8 @@ The output would be
     Hello - This is export module
     Welcome to MyNiceApplication
     99
+
+## Rules
+* Starred elements are allowed only on global level
+* If types are used as part of starred procedure's paramters/global variables, the corresponding type need to be starred as well (exception: basic types)
+* recursive imports need to be disallowed (`A` imports `B` imports `A`)
